@@ -1,2 +1,9 @@
-# simple-rock-paper-scissors-lab-32
-A simple rock paper scissors project
+# Rock Paper Scissors
+
+A simple rock paper scissors project.
+\n
+## Getting Started
+
+```bash
+python main.py
+```
